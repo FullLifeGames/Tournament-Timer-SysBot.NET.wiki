@@ -34,4 +34,6 @@ You can find and installation tutorial on this [here](https://github.com/kwsch/S
 
 * Make sure that you are in the overworld before running the bot and either have a tournament created or plan the bot to created one
 
+* Make sure lan-play is running
+
 * Run the bot
