@@ -30,7 +30,7 @@ You can find and installation tutorial on this [here](https://github.com/kwsch/S
     * `CustomRuleSet` (Default: `0`)
        * The custom ruleset which shall be used on tournament creation (look into the rules in you tournament creation screen and count the number it would need to go down)
 
-* Add a bot (with USB-Botbase use the noted down hub number to connect).
+* Add a bot (with USB-Botbase use the noted down [hub number](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) to connect).
 
 * Make sure that you are in the overworld before running the bot and either have a tournament created or plan the bot to created one
 
