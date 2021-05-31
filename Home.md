@@ -8,7 +8,7 @@ Get the SysBot.NET Build from here: https://github.com/FullLifeGames/SysBot.NET/
 
 Since the rules are in the usual case shared by lan-play, I would recommend the usage of the USB-Botbase and connecting your Nintendo Switch to your PC.
 
-You can find and installation tutorial on this [here](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
+You can find an installation tutorial on this [here](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 
 #### Usage
 
